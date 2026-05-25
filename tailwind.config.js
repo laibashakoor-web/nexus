@@ -60,7 +60,12 @@ export default {
         },
       },
       fontFamily: {
-        sans: ['Inter var', 'sans-serif'],
+        sans: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['Sora', 'Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+      },
+      boxShadow: {
+        soft: '0 10px 30px -15px rgba(15, 23, 42, 0.25)',
+        panel: '0 1px 2px rgba(15, 23, 42, 0.05), 0 12px 24px -16px rgba(15, 23, 42, 0.28)',
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-in-out',
